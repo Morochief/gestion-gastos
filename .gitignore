@@ -1,0 +1,94 @@
+# =============================
+# Global
+# =============================
+# Archivos de entorno
+.env
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs / editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# SO
+.DS_Store
+Thumbs.db
+
+# =============================
+# Frontend (Node/React)
+# =============================
+frontend/node_modules/
+frontend/dist/
+
+# build y lockfiles opcionales
+frontend/.next/
+frontend/.cache/
+
+# =============================
+# API Gateway (Go)
+# =============================
+api-gateway/bin/
+api-gateway/*.exe
+api-gateway/*.dll
+api-gateway/*.so
+api-gateway/*.dylib
+
+# módulos Go (opcional, si vendes el vendor)
+api-gateway/vendor/
+
+# =============================
+# Auth Service (Java/Maven)
+# =============================
+auth-service/target/
+auth-service/.mvn/
+auth-service/.settings/
+auth-service/.classpath
+auth-service/.project
+auth-service/.factorypath
+
+# =============================
+# Expense Service (Rust)
+# =============================
+expense-service/target/
+expense-service/Cargo.lock      # opcional: si prefieres regenerar
+expense-service/**/*.rs.bk
+
+# =============================
+# Report Service (Ruby)
+# =============================
+report-service/vendor/
+report-service/.bundle/
+report-service/*.gem
+report-service/log/
+report-service/tmp/
+report-service/*.lock       # si quieres ignorar Gemfile.lock
+
+# =============================
+# Docker
+# =============================
+# Ignora certificados, entornos y builds locales
+**/Dockerfile.*
+docker-compose.override.yml
+docker-compose.*.yml
+
+# =============================
+# Base de datos / scripts
+# =============================
+database/*.sql
+
+# =============================
+# Python (si usas scripts auxiliares)
+# =============================
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
